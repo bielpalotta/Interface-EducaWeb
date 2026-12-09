@@ -1,0 +1,300 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #eee;
+}
+
+.titulo-principal {
+    font-size: 30px;
+    color: #eee;
+}
+
+header {
+    background-color: rgb(29, 29, 118);
+    border: 5px solid;
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a{
+    color: #eee;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+}
+
+.navegacao-principal {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.web {
+    color: orange;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+}
+
+.botao-entrar {
+    color: #eee;
+    background-color: rgb(29, 29, 118);
+    font-size: 18px;
+    font-weight: bold;
+    border: 3px solid #eee;
+    border-radius: 35px;
+    padding: 10px 22px;
+    width: 105px;
+    text-decoration: none;
+}
+
+.btn {
+    transition: 0.2s;
+    user-select: none;
+}
+
+.btn:hover {
+    text-decoration: underline;
+    text-decoration-color: orange;
+}
+
+.cabecalho-principal {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    background-color: rgb(233, 240, 247);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.texto-cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.img-cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.img-cabecalho img {
+    width: 600px;
+    height: auto;
+}
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+
+}
+
+.frase-cabecalho {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+.botao-ver-cursos {
+    padding: 15px 50px;
+    color: #eee;
+    background-color: rgb(39, 30, 168);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.botao-ver-todos {
+    color: rgb(39, 30, 168);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+
+.titulo-cards {
+    padding: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    font-size: 25px;
+    margin: -40px -10px;
+}
+
+.grupo-cursos {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card-html-css, .card-javascript, .card-react, .card-banco-de-dados{
+    margin: 20px;
+    width: 400px;
+    min-height: 430px;
+    padding: 20px;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-html-css {
+    width: 550px;
+}
+
+.em-destaque {
+    background-color: rgb(39, 30, 168);
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 2px solid #eee;
+    color: #eee;
+    width: fit-content;
+    margin-bottom: 10px;
+}
+
+.topo-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+}
+
+.img-html-css, .img-curso {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.informacoes-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.informacoes-card h2 {
+    color: black;
+    font-size: 20px;
+    margin: 0 0 10px;
+    padding: 0;
+}
+
+.informacoes-card p {
+    font-size: 18px;
+    margin: 0;
+}
+
+.dados-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.dados-card div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.dados-card img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+
+.botao-saiba-mais-html-css, .botao-saiba-mais-javascript, .botao-saiba-mais-react, .botao-saiba-mais-banco-de-dados {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    margin-top: auto;
+    padding: 10px 10px;
+    cursor: pointer;
+}
+
+.botao-saiba-mais-html-css {
+    background-color: rgb(39, 30, 168);
+    color: #eee;
+    border: 2px solid #eee;
+}
+
+.botao-saiba-mais-javascript {
+    background-color: #eee;
+    color: green;
+    border: 2px solid green;
+}
+
+.botao-saiba-mais-react {
+    background-color: #eee;
+    color: blue;
+    border: 2px solid blue;
+}
+
+.botao-saiba-mais-banco-de-dados {
+    background-color: #eee;
+    color: rgb(184, 184, 31);
+    border: 2px solid rgb(216, 216, 19);
+}
+
+.grupo-informacoes {
+    margin-top: 30px;
+    padding: 30px 10%;
+    background-color: rgb(29, 29, 118);
+    color: #eee;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.redes-sociais {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 20px;
+}
+
+.informações-finais {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.paragrafo-final{
+    font-weight: 700;
+}
+
+.img-instagram, .img-facebook, .img-twitter, .img-linkedin{
+    border: 100%;
+    width: 50px;
+    height: 50px;
+}
+
+.links{
+    display: flex;
+    gap: 30px;
+}
